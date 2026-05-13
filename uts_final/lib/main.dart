@@ -74,7 +74,7 @@ class _HomePageState extends State<HomePage> {
             HeaderWidget(player: player),
             const SizedBox(height: 12),
 
-            // Stats chips
+            
             Row(
               children: [
                 ChipWidget(
